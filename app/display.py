@@ -5,15 +5,15 @@ from app.models import Book
 
 class Display(ABC):
     @abstractmethod
-    def display(self, book: Book) -> str:
+    def display(self, book: Book) -> None:
         pass
 
 
 class DisplayConsole(Display):
-    def display(self, book: Book) -> str:
+    def display(self, book: Book) -> None:
         print(book.content)
 
 
 class DisplayReverse(Display):
-    def display(self, book: Book) -> str:
+    def display(self, book: Book) -> None:
         print(book.content[::-1])
